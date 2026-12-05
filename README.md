@@ -1,7 +1,5 @@
 # Dashboard KPI Penjualan — Perspektif Finansial
 
-Tugas 2 mata kuliah **Data Warehouse dan Business Intelligence (BBK3BAB3)**, Program Studi S1 Sistem Informasi, Universitas Telkom (2026).
-
 Repositori ini adalah backup kueri SQL dan dokumentasi dashboard. Dashboard sendiri dibuat di Looker Studio (Data Studio) dan membaca data langsung dari PostgreSQL di Aiven.
 
 🔗 **Dashboard:** https://datastudio.google.com/reporting/3c535e3a-5a70-4f55-87ed-622a200c3aa7
